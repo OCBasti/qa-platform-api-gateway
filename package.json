@@ -1,0 +1,26 @@
+{
+  "name": "qa-platform-api-gateway",
+  "version": "1.0.0",
+  "description": "QA Platform API Gateway - Gateway/Controller Layer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "qa",
+    "platform",
+    "api-gateway",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "cors": "^2.8.6",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
